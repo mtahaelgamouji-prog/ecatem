@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" width="700" height="700">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e94b5b"/></marker></defs>
+<rect width="700" height="700" fill="#fff"/>
+<g fill="none"><g transform="translate(1.6 -16.6) scale(0.907)"><polygon points="70.3,519.6 431.5,519.6 698.1,373.4 336.9,373.4" fill="#f2f3f5" fill-opacity="1" stroke="#14388a" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="140.0,431.9 247.5,371.7 460.8,254.7 353.3,314.9" fill="#dfe6f3" fill-opacity="1" stroke="#14388a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="355.0,505.0 568.3,388.0 568.3,314.9 355.0,431.9" fill="#eef2f9" fill-opacity="1" stroke="#14388a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="247.5,371.7 355.0,431.9 568.3,314.9 460.8,254.7" fill="#f7f9fc" fill-opacity="1" stroke="#14388a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="140.0,505.0 355.0,505.0 355.0,431.9 247.5,371.7 140.0,431.9" fill="#fff" fill-opacity="1" stroke="#14388a" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="426.1" y1="466.0" x2="426.1" y2="392.9" stroke="#14388a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="426.1" y1="392.9" x2="318.6" y2="332.7" stroke="#14388a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="497.2" y1="427.0" x2="497.2" y2="353.9" stroke="#14388a" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="497.2" y1="353.9" x2="389.7" y2="293.7" stroke="#14388a" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="372.8,462.4 408.3,442.9 408.3,417.3 372.8,436.8" fill="#fff" fill-opacity="1" stroke="#14388a" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="443.9,423.4 479.4,403.9 479.4,378.3 443.9,397.8" fill="#fff" fill-opacity="1" stroke="#14388a" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="515.0,384.4 550.5,364.9 550.5,339.3 515.0,358.8" fill="#fff" fill-opacity="1" stroke="#14388a" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="215.2,505.0 279.8,505.0 279.8,442.9 215.2,442.9" fill="#eef2f9" fill-opacity="1" stroke="#14388a" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="247.5" y1="505.0" x2="247.5" y2="442.9" stroke="#14388a" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="355.0" y1="431.9" x2="423.8" y2="505.0" stroke="#14388a" stroke-width="1" stroke-linecap="round"/>
+<line x1="423.8" y1="505.0" x2="423.8" y2="511.4" stroke="#14388a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="461.6" y1="373.4" x2="530.4" y2="446.5" stroke="#14388a" stroke-width="1" stroke-linecap="round"/>
+<line x1="530.4" y1="446.5" x2="530.4" y2="453.0" stroke="#14388a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="568.3" y1="314.9" x2="637.1" y2="388.0" stroke="#14388a" stroke-width="1" stroke-linecap="round"/>
+<line x1="637.1" y1="388.0" x2="637.1" y2="394.5" stroke="#14388a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="140.0" y1="505.0" x2="140.0" y2="548.0" stroke="#e94b5b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="355.0" y1="505.0" x2="355.0" y2="548.0" stroke="#e94b5b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="140.0" y1="548.0" x2="355.0" y2="548.0" stroke="#e94b5b" stroke-width="1.6" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<g transform="translate(247.5 569.0) rotate(0.0)"><text text-anchor="middle" font-family="Open Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#e94b5b">A</text></g>
+<line x1="441.0" y1="505.0" x2="466.8" y2="505.0" stroke="#e94b5b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="654.3" y1="388.0" x2="680.1" y2="388.0" stroke="#e94b5b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="466.8" y1="505.0" x2="680.1" y2="388.0" stroke="#e94b5b" stroke-width="1.6" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<g transform="translate(565.7 437.5) rotate(-28.7)"><text text-anchor="middle" font-family="Open Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#e94b5b">B</text></g>
+<line x1="140.0" y1="505.0" x2="88.4" y2="505.0" stroke="#e94b5b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="140.0" y1="371.7" x2="88.4" y2="371.7" stroke="#e94b5b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="88.4" y1="505.0" x2="88.4" y2="371.7" stroke="#e94b5b" stroke-width="1.6" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<g transform="translate(72.4 443.4) rotate(-90.0)"><text text-anchor="middle" font-family="Open Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#e94b5b">C</text></g>
+<line x1="140.0" y1="371.7" x2="247.5" y2="371.7" stroke="#e94b5b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/></g></g>
+</svg>

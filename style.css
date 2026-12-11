@@ -1026,3 +1026,28 @@ html[lang="ar"] .ttl,html[lang="ar"] .sb-ttl,html[lang="ar"] .ct2-ttl,html[lang=
 .fair-box .fair h2{color:#fff!important}
 .gv-c.gv-cut{background:var(--bg2)}
 .gv-c.gv-cut img{mix-blend-mode:multiply}
+
+/* Tentes : dessins techniques, fabrication, étapes */
+.tdraw img{object-fit:contain!important;background:#fff;mix-blend-mode:normal!important}
+.pk-im.tdraw{background:#fff}
+.pg-s.tdraw{background:#fff}
+.tk-fab{background:var(--navy)!important;color:#fff!important}
+.tk-fab::before{background:#fff!important}
+.tk-l{display:inline-grid;place-items:center;width:26px;height:26px;background:var(--red2,#e94b5b);color:#fff;font-weight:700}
+.tk-uses{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.tk-uses li{background:#fff;border-left:3px solid var(--red2,#e94b5b);padding:16px 18px;font-weight:600;color:var(--navy)}
+[dir="rtl"] .tk-uses li{border-left:0;border-right:3px solid var(--red2,#e94b5b)}
+.fairimg.tdraw{background:#fff;padding:20px}
+.tp{padding:80px 0;background:#fff}
+.tp .ttl{margin:6px 0 40px}
+.tp-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:1px solid var(--line,#dde2ea)}
+.tp-steps li{position:relative;padding:28px 24px 10px 0}
+.tp-steps li+li{padding-left:24px;border-left:1px solid var(--line,#dde2ea)}
+[dir="rtl"] .tp-steps li{padding:28px 0 10px 24px}
+[dir="rtl"] .tp-steps li+li{padding-right:24px;padding-left:24px;border-left:0;border-right:1px solid var(--line,#dde2ea)}
+.tp-n{display:block;font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--red2,#e94b5b)}
+.tp-steps svg{width:38px;height:38px;color:var(--navy);margin:14px 0 12px}
+.tp-steps h3{margin:0 0 8px;font-size:17px;color:#111}
+.tp-steps p{margin:0;font-size:14.5px;line-height:1.6;color:#555}
+@media(max-width:980px){.tp-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.tp-steps li,.tp-steps li+li,[dir="rtl"] .tp-steps li,[dir="rtl"] .tp-steps li+li{padding:24px 20px 20px 0;border:0;border-bottom:1px solid var(--line,#dde2ea)}}
+@media(max-width:560px){.tp-steps{grid-template-columns:1fr}.tp{padding:56px 0}}

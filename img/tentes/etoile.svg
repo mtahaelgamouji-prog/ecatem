@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" width="700" height="700">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" fill="#e94b5b"/></marker></defs>
+<rect width="700" height="700" fill="#fff"/>
+<g fill="none"><g transform="translate(81.2 79.6) scale(0.723)"><polygon points="-29.0,524.0 531.0,524.0 773.0,392.0 213.0,392.0" fill="#f2f3f5" fill-opacity="1" stroke="#14388a" stroke-width="0" stroke-linejoin="round"/>
+<path d="M372.0,234.0 Q490.4,317.2 587.2,410.8 Q433.8,384.3 315.2,410.8 Q340.8,317.2 372.0,234.0 Z" fill="#dfe6f3" stroke="#14388a" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M372.0,234.0 Q340.8,317.2 315.2,410.8 Q256.2,363.2 132.0,378.0 Q240.0,299.2 372.0,234.0 Z" fill="#dfe6f3" stroke="#14388a" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M372.0,234.0 Q504.0,299.2 612.0,378.0 Q549.5,363.2 587.2,410.8 Q490.4,317.2 372.0,234.0 Z" fill="#eef2f9" stroke="#14388a" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M372.0,234.0 Q240.0,299.2 132.0,378.0 Q194.5,396.8 156.8,497.2 Q253.6,364.8 372.0,234.0 Z" fill="#eef2f9" stroke="#14388a" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M372.0,234.0 Q253.6,364.8 156.8,497.2 Q310.2,451.7 428.8,497.2 Q403.2,364.8 372.0,234.0 Z" fill="#f7f9fc" stroke="#14388a" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M372.0,234.0 Q403.2,364.8 428.8,497.2 Q487.8,396.8 612.0,378.0 Q504.0,299.2 372.0,234.0 Z" fill="#f7f9fc" stroke="#14388a" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="132.0" y1="458.0" x2="132.0" y2="378.0" stroke="#14388a" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="132.0" y1="378.0" x2="64.8" y2="458.0" stroke="#14388a" stroke-width="1" stroke-linecap="round"/>
+<line x1="64.8" y1="458.0" x2="64.8" y2="464.0" stroke="#14388a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="612.0" y1="458.0" x2="612.0" y2="378.0" stroke="#14388a" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="612.0" y1="378.0" x2="679.2" y2="458.0" stroke="#14388a" stroke-width="1" stroke-linecap="round"/>
+<line x1="679.2" y1="458.0" x2="679.2" y2="464.0" stroke="#14388a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="156.8" y1="497.2" x2="156.8" y2="506.0" stroke="#14388a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="428.8" y1="497.2" x2="428.8" y2="506.0" stroke="#14388a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="587.2" y1="410.8" x2="587.2" y2="419.6" stroke="#14388a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="315.2" y1="410.8" x2="315.2" y2="419.6" stroke="#14388a" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="372.0" y1="234.0" x2="372.0" y2="210.0" stroke="#14388a" stroke-width="2" stroke-linecap="round"/>
+<line x1="132.0" y1="458.0" x2="-4.4" y2="532.4" stroke="#e94b5b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="612.0" y1="458.0" x2="475.6" y2="532.4" stroke="#e94b5b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="-4.4" y1="532.4" x2="475.6" y2="532.4" stroke="#e94b5b" stroke-width="1.6" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<g transform="translate(235.6 553.4) rotate(0.0)"><text text-anchor="middle" font-family="Open Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#e94b5b">A</text></g>
+<line x1="684.0" y1="458.0" x2="684.0" y2="458.0" stroke="#e94b5b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="684.0" y1="234.0" x2="684.0" y2="234.0" stroke="#e94b5b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="684.0" y1="458.0" x2="684.0" y2="234.0" stroke="#e94b5b" stroke-width="1.6" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<g transform="translate(668.0 351.0) rotate(-90.0)"><text text-anchor="middle" font-family="Open Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#e94b5b">C</text></g>
+<line x1="372.0" y1="234.0" x2="684.0" y2="234.0" stroke="#e94b5b" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 3"/></g></g>
+</svg>
